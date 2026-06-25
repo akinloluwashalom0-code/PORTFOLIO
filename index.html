@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shalom Akinpelu — Creative Technologist & Visionary</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Clash+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-text">SA</span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="work.html" class="nav-link">Work</a>
+                <a href="projects.html" class="nav-link">Projects</a>
+                <a href="blog.html" class="nav-link">Journey</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <button class="dark-mode-toggle" id="darkModeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title animate-fade-up">
+                    Building the Future <br>
+                    <span class="gradient-text">One Creative Vision</span> at a Time
+                </h1>
+                <p class="hero-subtitle animate-fade-up" style="animation-delay: 0.1s">
+                    Creative technologist, engineer, content creator — turning ideas into powerful digital experiences
+                </p>
+                <div class="hero-cta animate-fade-up" style="animation-delay: 0.2s">
+                    <a href="work.html" class="btn btn-primary">View My Work</a>
+                    <a href="contact.html" class="btn btn-secondary">Get in Touch</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="profile-card animate-float">
+                    <div class="profile-image">
+                        <img src="assets/images/profile.jpg" alt="Shalom Akinpelu" onerror="this.style.display='none'">
+                        <div class="image-placeholder" id="profilePlaceholder">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                    <div class="profile-info">
+                        <h3>Shalom Akinpelu</h3>
+                        <p>Creator & Innovator</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Explore below</span>
+        </div>
+    </section>
+
+    <!-- About Preview Section -->
+    <section class="about-preview" id="about">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <p class="section-subtitle">Creative visionary & entrepreneur</p>
+            </div>
+            
+            <div class="about-preview-content">
+                <div class="about-preview-text">
+                    <p>
+                        I'm a passionate creator at the intersection of technology, design, and storytelling. 
+                        Combining engineering expertise with artistic vision to build powerful digital experiences.
+                    </p>
+                    <a href="about.html" class="btn btn-primary" style="margin-top: 1.5rem;">Read Full Story</a>
+                </div>
+                <div class="about-preview-stats">
+                    <div class="stat-card">
+                        <h3>500+</h3>
+                        <p>Projects</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>7+</h3>
+                        <p>Years</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>100+</h3>
+                        <p>Clients</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What I Do Preview -->
+    <section class="work-preview" id="work-preview">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">What I Do</h2>
+                <p class="section-subtitle">Creative and technical expertise</p>
+            </div>
+            
+            <div class="work-grid-preview">
+                <div class="work-item-preview">
+                    <div class="work-icon"><i class="fas fa-camera"></i></div>
+                    <h3>Photography</h3>
+                </div>
+                <div class="work-item-preview">
+                    <div class="work-icon"><i class="fas fa-film"></i></div>
+                    <h3>Videography</h3>
+                </div>
+                <div class="work-item-preview">
+                    <div class="work-icon"><i class="fas fa-palette"></i></div>
+                    <h3>Design</h3>
+                </div>
+                <div class="work-item-preview">
+                    <div class="work-icon"><i class="fas fa-code"></i></div>
+                    <h3>Engineering</h3>
+                </div>
+                <div class="work-item-preview">
+                    <div class="work-icon"><i class="fas fa-wand-magic-sparkles"></i></div>
+                    <h3>Creative Direction</h3>
+                </div>
+                <div class="work-item-preview">
+                    <div class="work-icon"><i class="fas fa-heart"></i></div>
+                    <h3>Lifestyle</h3>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 3rem;">
+                <a href="work.html" class="btn btn-primary">Explore Full Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Projects Preview -->
+    <section class="projects-preview" id="projects">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Work</h2>
+                <p class="section-subtitle">Showcase of recent projects</p>
+            </div>
+            
+            <div class="projects-grid-preview">
+                <div class="project-preview-card">
+                    <div class="project-preview-image">
+                        <img src="assets/images/project1.jpg" alt="Project 1" onerror="this.style.display='none'">
+                        <div class="image-placeholder-large">
+                            <i class="fas fa-image"></i>
+                        </div>
+                    </div>
+                    <h3>Brand Identity Redesign</h3>
+                    <p>Tech startup rebrand</p>
+                </div>
+
+                <div class="project-preview-card">
+                    <div class="project-preview-image">
+                        <img src="assets/images/project2.jpg" alt="Project 2" onerror="this.style.display='none'">
+                        <div class="image-placeholder-large">
+                            <i class="fas fa-film"></i>
+                        </div>
+                    </div>
+                    <h3>Documentary Film</h3>
+                    <p>5-part series</p>
+                </div>
+
+                <div class="project-preview-card">
+                    <div class="project-preview-image">
+                        <img src="assets/images/project3.jpg" alt="Project 3" onerror="this.style.display='none'">
+                        <div class="image-placeholder-large">
+                            <i class="fas fa-code"></i>
+                        </div>
+                    </div>
+                    <h3>SaaS Platform</h3>
+                    <p>10k+ active users</p>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 3rem;">
+                <a href="projects.html" class="btn btn-primary">View All Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Journey Preview -->
+    <section class="blog-preview" id="blog">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">My Journey</h2>
+                <p class="section-subtitle">Growth, learning, and insights</p>
+            </div>
+            
+            <div class="blog-grid-preview">
+                <article class="blog-preview-card">
+                    <div class="blog-date">May 2026</div>
+                    <h3>The Art of Creative Vision</h3>
+                    <p>How great creators develop consistency in their work.</p>
+                </article>
+
+                <article class="blog-preview-card">
+                    <div class="blog-date">April 2026</div>
+                    <h3>Engineering Meets Creativity</h3>
+                    <p>Technical skills enhance creative output across disciplines.</p>
+                </article>
+
+                <article class="blog-preview-card">
+                    <div class="blog-date">March 2026</div>
+                    <h3>Behind the Scenes: My Process</h3>
+                    <p>A look into my creative workflow and methodology.</p>
+                </article>
+            </div>
+            
+            <div style="text-align: center; margin-top: 3rem;">
+                <a href="blog.html" class="btn btn-primary">Read All Articles</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lifestyle Preview -->
+    <section class="lifestyle-preview">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">Lifestyle</h2>
+                <p class="section-subtitle">Beyond the work — my daily life</p>
+            </div>
+            
+            <div class="lifestyle-grid-preview">
+                <div class="lifestyle-preview-item">
+                    <div class="lifestyle-preview-image">
+                        <img src="assets/images/lifestyle1.jpg" alt="Fitness" onerror="this.style.display='none'">
+                        <div class="image-placeholder">
+                            <i class="fas fa-dumbbell"></i>
+                        </div>
+                    </div>
+                    <h3>Fitness & Health</h3>
+                </div>
+
+                <div class="lifestyle-preview-item">
+                    <div class="lifestyle-preview-image">
+                        <img src="assets/images/lifestyle2.jpg" alt="Behind the Scenes" onerror="this.style.display='none'">
+                        <div class="image-placeholder">
+                            <i class="fas fa-camera"></i>
+                        </div>
+                    </div>
+                    <h3>Behind the Scenes</h3>
+                </div>
+
+                <div class="lifestyle-preview-item">
+                    <div class="lifestyle-preview-image">
+                        <img src="assets/images/lifestyle3.jpg" alt="Learning" onerror="this.style.display='none'">
+                        <div class="image-placeholder">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                    </div>
+                    <h3>Learning & Growth</h3>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 3rem;">
+                <a href="lifestyle.html" class="btn btn-primary">Explore Lifestyle</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section class="contact-cta" id="contact-cta">
+        <div class="section-container">
+            <div class="contact-cta-content">
+                <h2>Let's Create Something Amazing</h2>
+                <p>Have a project in mind? Let's collaborate and bring your vision to life.</p>
+                <a href="contact.html" class="btn btn-primary">Get in Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="section-container">
+            <div class="footer-content">
+                <p>&copy; 2026 Shalom Akinpelu. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                    <a href="#">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

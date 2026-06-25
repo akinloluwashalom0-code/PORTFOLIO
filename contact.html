@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — Shalom Akinpelu</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Clash+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-text">SA</span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="work.html" class="nav-link">Work</a>
+                <a href="projects.html" class="nav-link">Projects</a>
+                <a href="blog.html" class="nav-link">Journey</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <button class="dark-mode-toggle" id="darkModeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="section-container">
+            <h1 class="page-title animate-fade-up">Let's Connect</h1>
+            <p class="page-subtitle animate-fade-up" style="animation-delay: 0.1s">Reach out and let's create something amazing together</p>
+        </div>
+    </section>
+
+    <!-- Contact Content -->
+    <section class="page-content">
+        <div class="section-container">
+            <div class="contact-full-grid">
+                <div class="contact-form-section">
+                    <h2>Send Me a Message</h2>
+                    <form class="contact-full-form">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" placeholder="John Doe" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="Project Inquiry" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="category">Project Type</label>
+                            <select id="category" name="category" required>
+                                <option value="">Select a category</option>
+                                <option value="photography">Photography</option>
+                                <option value="videography">Videography</option>
+                                <option value="design">Graphic Design</option>
+                                <option value="editing">Video Editing</option>
+                                <option value="engineering">Engineering</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" name="message" placeholder="Tell me about your project..." rows="6" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+
+                <div class="contact-info-section">
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>Email</h3>
+                        <p class="info-text">hello@shalom.com</p>
+                        <a href="mailto:hello@shalom.com" class="info-link">Send Email →</a>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <h3>WhatsApp</h3>
+                        <p class="info-text">+1 (234) 567-8900</p>
+                        <a href="https://wa.me/12345678900" class="info-link" target="_blank">Message on WhatsApp →</a>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h3>Phone</h3>
+                        <p class="info-text">+1 (234) 567-8900</p>
+                        <a href="tel:+12345678900" class="info-link">Call Me →</a>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-location-dot"></i>
+                        </div>
+                        <h3>Location</h3>
+                        <p class="info-text">Available Globally</p>
+                        <p class="info-desc">Remote-first, open to projects worldwide</p>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h3>Response Time</h3>
+                        <p class="info-text">24-48 Hours</p>
+                        <p class="info-desc">I typically respond to inquiries within 24-48 hours</p>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <h3>Social Media</h3>
+                        <div class="social-links-full">
+                            <a href="#" class="social-link-icon" title="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="social-link-icon" title="TikTok">
+                                <i class="fab fa-tiktok"></i>
+                            </a>
+                            <a href="#" class="social-link-icon" title="Twitter">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="social-link-icon" title="LinkedIn">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                            <a href="#" class="social-link-icon" title="YouTube">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="page-content">
+        <div class="section-container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="faq-grid">
+                <div class="faq-card">
+                    <h3>What's your typical turnaround time?</h3>
+                    <p>
+                        Project timelines vary based on complexity and scope. Most projects take 2-8 weeks. 
+                        We'll discuss a detailed timeline during our initial consultation.
+                    </p>
+                </div>
+
+                <div class="faq-card">
+                    <h3>Do you offer custom packages?</h3>
+                    <p>
+                        Yes! Every project is unique. I create custom proposals tailored to your specific needs, 
+                        budget, and timeline. Let's discuss your requirements.
+                    </p>
+                </div>
+
+                <div class="faq-card">
+                    <h3>What's your pricing structure?</h3>
+                    <p>
+                        Pricing depends on project scope, complexity, and deliverables. I offer competitive rates 
+                        and flexible payment options. Get a customized quote for your project.
+                    </p>
+                </div>
+
+                <div class="faq-card">
+                    <h3>Do you work with international clients?</h3>
+                    <p>
+                        Absolutely! I work with clients worldwide. Time zone differences are no problem — 
+                        we'll find a communication schedule that works for everyone.
+                    </p>
+                </div>
+
+                <div class="faq-card">
+                    <h3>What's your revision policy?</h3>
+                    <p>
+                        I include multiple rounds of revisions to ensure you're completely satisfied with the final deliverables. 
+                        Unlimited requests are available on extended retainer arrangements.
+                    </p>
+                </div>
+
+                <div class="faq-card">
+                    <h3>How do we get started?</h3>
+                    <p>
+                        Simply fill out the contact form above or reach out via email/WhatsApp. 
+                        We'll have an initial consultation to discuss your project and next steps.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="section-container">
+            <div class="footer-content">
+                <p>&copy; 2026 Shalom Akinpelu. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                    <a href="#">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
